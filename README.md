@@ -1,6 +1,7 @@
 ### Envfriend Chrome Extension
 
-<img width="310" alt="image" src="https://github.com/user-attachments/assets/80af9934-92c6-45bd-a5d0-a75b951109bc" />
+<img width="358" alt="Envfriend with an expanded environment list" src="docs/screenshot-expanded.png" />
+<img width="358" alt="Envfriend with overrides applied" src="docs/screenshot-overrides.png" />
 
 
 ### Versions:
